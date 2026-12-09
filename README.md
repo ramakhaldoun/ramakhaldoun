@@ -8,7 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramakhaldoun)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rama-khaldoun03/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/ramakhaldoun/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ramakhaldoun.github.io/portfolio/)
 
 </div>
 
@@ -50,13 +50,13 @@ These technologies are listed from code in my project repositories.
 ### 🦷 [MedAssist Dental](https://github.com/ramakhaldoun/clinic_dental)
 A bilingual dental-care platform prototype with patient, dentist, and clinic administration areas, plus an appointment-booking flow. Built with Laravel, PHP, HTML, CSS, and JavaScript.
 
-### 🎓 [EduTrack](https://github.com/ramakhaldoun/EduTrack)
+### 🎓 [EduTrack](https://github.com/ramakhaldoun/EduTrack) · [Live Demo](https://ramakhaldoun.github.io/EduTrack/)
 A school dashboard for students, assignments, quizzes, exams, grades, and archived records. Built with HTML, CSS, JavaScript, and JSON-backed sample data.
 
-### 🤝 [Ma'aky](https://github.com/ramakhaldoun/masterpiece-project)
+### 🤝 [Ma'aky](https://github.com/ramakhaldoun/masterpiece-project) · [Live Demo](https://ramakhaldoun.github.io/masterpiece-project/)
 A bilingual front-end prototype with pages for communities, stories, resources, activities, messages, and support.
 
-### 📚 [StudyPlanner](https://github.com/ramakhaldoun/study-planner)
+### 📚 [StudyPlanner](https://github.com/ramakhaldoun/study-planner) · [Live Demo](https://ramakhaldoun.github.io/study-planner/)
 A browser-based planner for organizing study tasks, tracking progress, filtering work, and switching between light and dark themes. Built with HTML, CSS, and JavaScript.
 
 ### ⚖️ [Legal Consultation Booking System](https://github.com/ramakhaldoun/Legal_consultation_booking_system)
