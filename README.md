@@ -59,6 +59,9 @@ A bilingual front-end prototype with pages for communities, stories, resources, 
 ### 📚 [StudyPlanner](https://github.com/ramakhaldoun/study-planner) · [Live Demo](https://ramakhaldoun.github.io/study-planner/)
 A browser-based planner for organizing study tasks, tracking progress, filtering work, and switching between light and dark themes. Built with HTML, CSS, and JavaScript.
 
+### 🏦 [Bank App](https://github.com/ramakhaldoun/bank-app) · [Live Demo](https://ramakhaldoun.github.io/bank-app/)
+A React and Vite front-end prototype for viewing example accounts and adding an account.
+
 ### ⚖️ [Legal Consultation Booking System](https://github.com/ramakhaldoun/Legal_consultation_booking_system)
 An early PHP and MySQL project with account registration and login flows for clients, lawyers, and administrators.
 
